@@ -1302,6 +1302,8 @@ const restaurants=[
 ]
 function getrestaurant(restaurants){
     const root=document.getElementById('root');
+
+
     restaurants.forEach(restaurant => {
         // create a card
         // 1 image 
@@ -1397,6 +1399,8 @@ function getrestaurant(restaurants){
 
 
 getrestaurant(restaurants);
+
+
 
 document.getElementById('Alcohol').addEventListener('click',()=>{
   const result= restaurants.filter ((obj)=>obj.alcohol);
